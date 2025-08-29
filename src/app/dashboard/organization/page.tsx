@@ -7,7 +7,7 @@ import { useAuth } from "@/contexts/AuthContext";
 import { formatDate } from "@/lib/utils";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
-import { useState } from "react";
+import { useState, useEffect } from "react";
 
 type Program = {
   id: string;
